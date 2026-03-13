@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Snack Game</string>
+    <string name="snack_length">Snack Length: %1$d</string>
+    <string name="game_over">Game Over - Length: %1$d</string>
+</resources>
